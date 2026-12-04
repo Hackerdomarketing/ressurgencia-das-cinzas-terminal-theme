@@ -41,17 +41,14 @@ curl -fsSL https://raw.githubusercontent.com/Hackerdomarketing/ressurgencia-das-
 | Fira Code font included and installed | ❌ | ✅ |
 | Terminals covered by the same look | 1 | 7 |
 
-## See it for real
+## See it with Claude Code
 
-Nothing staged. The same agent request, the same window, captured on macOS Terminal. Left: the factory Basic profile. Right: Ressurgência das Cinzas, with its glass background over the default macOS wallpaper (Tahoe).
+The same request to Claude Code, in two macOS Terminal windows. Left: everything factory (Basic profile and Claude Code's light theme). Right: Ressurgência das Cinzas, with the glass background, your message on a brick-red band and the matching Claude Code theme.
 
-<img src="docs/real-comparison-en.jpg" alt="Real screenshots of the same Claude Code request on macOS Terminal. Left: factory Basic profile in light mode, where removed lines and secondary text are pale gray on white and nearly invisible. Right: Ressurgência das Cinzas with a translucent dark background, the user's message on a brick-red band, removed lines on dark red and every line readable." width="100%">
+<img src="docs/real-comparison-en.jpg" alt="Two full macOS Terminal windows side by side over a dark background with an ember glow, both showing the same Claude Code session, input box and status line. Left: factory default, white background with pink and green diff bands. Right: Ressurgência das Cinzas, dark translucent glass, the user message on a brick-red band, dark red diff bands, ember highlights and a red cursor." width="100%">
 
-The same diff, up close:
 
-<img src="docs/zoom-detail-en.jpg" alt="Zoomed real capture of the same four-line diff. Factory default: removed lines almost disappear in light gray on white, with neon cyan, yellow and magenta. Ressurgência das Cinzas: removed lines on dark red bands, added lines on dark gray, crimson and ember highlights, all readable." width="100%">
-
-<sub>Real screenshots, cropped. The title bar and the status line were removed.</sub>
+<sub>Image recreated from real screenshots, keeping the same text and colors, on a studio background. <a href="docs/real-capture-en.jpg">See the original screenshot</a>, taken over the author's own wallpaper (only the window title text was replaced, because it showed the computer's user name).</sub>
 
 ## Install
 
@@ -214,17 +211,14 @@ curl -fsSL https://raw.githubusercontent.com/Hackerdomarketing/ressurgencia-das-
 | Fonte Fira Code incluída e instalada | ❌ | ✅ |
 | Terminais com o mesmo visual | 1 | 7 |
 
-## Veja de verdade
+## Veja com o Claude Code
 
-Nada encenado. O mesmo pedido ao agente, a mesma janela, capturados no Terminal do Mac. À esquerda, o perfil Básico de fábrica. À direita, o Ressurgência das Cinzas, com o fundo de vidro sobre o papel de parede padrão do macOS (Tahoe).
+O mesmo pedido ao Claude Code, em duas janelas do Terminal do Mac. À esquerda, tudo de fábrica (perfil Básico e tema claro do Claude Code). À direita, o Ressurgência das Cinzas, com o fundo de vidro, a sua mensagem numa faixa vermelho-tijolo e o tema do Claude Code combinando.
 
-<img src="docs/real-comparison-pt.jpg" alt="Capturas reais do mesmo pedido ao Claude Code no Terminal do Mac. À esquerda, o perfil Básico de fábrica no modo claro, onde as linhas removidas e o texto secundário ficam cinza-claro sobre branco e quase somem. À direita, o Ressurgência das Cinzas com fundo escuro translúcido, a mensagem do usuário numa faixa vermelho-tijolo, as linhas removidas em vermelho-escuro e todas as linhas legíveis." width="100%">
+<img src="docs/real-comparison-pt.jpg" alt="Duas janelas inteiras do Terminal do Mac lado a lado sobre um fundo escuro com brilho cor de brasa, as duas com a mesma sessão do Claude Code, a caixa de digitar e a barra de status. À esquerda, de fábrica, fundo branco com faixas rosa e verde nas alterações. À direita, o Ressurgência das Cinzas, vidro escuro translúcido, a mensagem do usuário numa faixa vermelho-tijolo, faixas vermelho-escuras nas alterações, destaques cor de brasa e cursor vermelho." width="100%">
 
-A mesma alteração, de perto:
 
-<img src="docs/zoom-detail-pt.jpg" alt="Captura real ampliada da mesma alteração de quatro linhas. De fábrica: as linhas removidas quase somem em cinza-claro sobre branco, com ciano, amarelo e magenta neon. Ressurgência das Cinzas: linhas removidas em faixas vermelho-escuras, linhas adicionadas em cinza-escuro, destaques em carmim e brasa, tudo legível." width="100%">
-
-<sub>Capturas reais, recortadas. A barra de título e a linha de status foram removidas.</sub>
+<sub>Imagem recriada a partir de capturas reais, com os mesmos textos e cores, num fundo de estúdio. <a href="docs/real-capture-pt.jpg">Veja a captura original</a>, feita sobre o papel de parede do próprio autor (só o texto do título da janela foi trocado, porque mostrava o nome de usuário do computador).</sub>
 
 ## Instalação
 
