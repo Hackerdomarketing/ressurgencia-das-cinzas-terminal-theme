@@ -43,7 +43,7 @@ curl -fsSL https://raw.githubusercontent.com/Hackerdomarketing/ressurgencia-das-
 
 ## See it for real
 
-Nothing staged. The same agent request, the same window, captured on macOS Terminal. Left: the factory Basic profile. Right: Ressurgência das Cinzas, with its glass background over a phoenix wallpaper.
+Nothing staged. The same agent request, the same window, captured on macOS Terminal. Left: the factory Basic profile. Right: Ressurgência das Cinzas, with its glass background over the default macOS wallpaper (Tahoe).
 
 <img src="docs/real-comparison-en.jpg" alt="Real screenshots of the same Claude Code request on macOS Terminal. Left: factory Basic profile in light mode, where removed lines and secondary text are pale gray on white and nearly invisible. Right: Ressurgência das Cinzas with a translucent dark background, the user's message on a brick-red band, removed lines on dark red and every line readable." width="100%">
 
@@ -216,7 +216,7 @@ curl -fsSL https://raw.githubusercontent.com/Hackerdomarketing/ressurgencia-das-
 
 ## Veja de verdade
 
-Nada encenado. O mesmo pedido ao agente, a mesma janela, capturados no Terminal do Mac. À esquerda, o perfil Básico de fábrica. À direita, o Ressurgência das Cinzas, com o fundo de vidro sobre um papel de parede de fênix.
+Nada encenado. O mesmo pedido ao agente, a mesma janela, capturados no Terminal do Mac. À esquerda, o perfil Básico de fábrica. À direita, o Ressurgência das Cinzas, com o fundo de vidro sobre o papel de parede padrão do macOS (Tahoe).
 
 <img src="docs/real-comparison-pt.jpg" alt="Capturas reais do mesmo pedido ao Claude Code no Terminal do Mac. À esquerda, o perfil Básico de fábrica no modo claro, onde as linhas removidas e o texto secundário ficam cinza-claro sobre branco e quase somem. À direita, o Ressurgência das Cinzas com fundo escuro translúcido, a mensagem do usuário numa faixa vermelho-tijolo, as linhas removidas em vermelho-escuro e todas as linhas legíveis." width="100%">
 
