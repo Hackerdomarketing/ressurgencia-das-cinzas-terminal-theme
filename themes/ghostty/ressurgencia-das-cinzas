@@ -1,0 +1,28 @@
+# Ressurgência das Cinzas — terminal theme by Hacker do Marketing (CC BY 4.0)
+# https://github.com/Hackerdomarketing/ressurgencia-das-cinzas-terminal-theme
+background = #0a0a0a
+foreground = #c8b8a8
+cursor-color = #ff3333
+cursor-text = #0a0a0a
+selection-background = #991133
+selection-foreground = #e8d8c8
+palette = 0=#0e0e0e
+palette = 1=#cc1111
+palette = 2=#8a4a2a
+palette = 3=#e85a1a
+palette = 4=#5a5450
+palette = 5=#991133
+palette = 6=#6a7070
+palette = 7=#9e8e7e
+palette = 8=#303030
+palette = 9=#ff2222
+palette = 10=#cc6633
+palette = 11=#ff6a00
+palette = 12=#807870
+palette = 13=#cc2255
+palette = 14=#909898
+palette = 15=#e8d8c8
+
+# Glass effect: 80% opacity with blur (delete these two lines for a solid background)
+background-opacity = 0.8
+background-blur = 30

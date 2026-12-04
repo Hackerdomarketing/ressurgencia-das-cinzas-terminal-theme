@@ -1,0 +1,25 @@
+name: Ressurgência das Cinzas
+accent: '#ff3333'
+cursor: '#ff3333'
+background: '#0a0a0a'
+foreground: '#c8b8a8'
+details: darker
+terminal_colors:
+  normal:
+    black: '#0e0e0e'
+    red: '#cc1111'
+    green: '#8a4a2a'
+    yellow: '#e85a1a'
+    blue: '#5a5450'
+    magenta: '#991133'
+    cyan: '#6a7070'
+    white: '#9e8e7e'
+  bright:
+    black: '#303030'
+    red: '#ff2222'
+    green: '#cc6633'
+    yellow: '#ff6a00'
+    blue: '#807870'
+    magenta: '#cc2255'
+    cyan: '#909898'
+    white: '#e8d8c8'
